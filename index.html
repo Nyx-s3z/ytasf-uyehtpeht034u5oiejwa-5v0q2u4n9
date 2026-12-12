@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emnity Client — The Roblox alternative launcher</title>
+<meta name="description" content="Emnity Client is a free alternative Roblox launcher with 21 built-in mods: keystrokes, CPS, FPS, ping graph, CPU/RAM, crosshair, media player and more. Download for Windows.">
+<meta property="og:title" content="Emnity Client">
+<meta property="og:description" content="The free Roblox alternative launcher. 21 built-in mods, one install.">
+<meta property="og:image" content="assets/hero.webp">
+<meta name="theme-color" content="#0b0709">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23e11d3c'/><text x='16' y='23' font-family='Arial' font-weight='900' font-size='20' text-anchor='middle' fill='white'>E</text></svg>">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero.webp">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="nav__inner">
+    <a class="brand" href="#top" aria-label="Emnity Client home">
+      <span class="brand__mark" aria-hidden="true">E</span>
+      <span class="brand__name">Emnity<span>Client</span></span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#mods">Mods</a>
+      <a href="#download">Download</a>
+      <a href="#faq">FAQ</a>
+      <a href="#" data-link="discord">Discord</a>
+    </nav>
+    <a class="btn btn--sm btn--primary" href="#download">Download</a>
+    <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="#features">Features</a>
+    <a href="#mods">Mods</a>
+    <a href="#download">Download</a>
+    <a href="#faq">FAQ</a>
+    <a href="#" data-link="discord">Discord</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <img class="hero__bg" src="assets/hero.webp" alt="" width="1774" height="887">
+    <div class="hero__shade" aria-hidden="true"></div>
+    <div class="hero__embers" aria-hidden="true"></div>
+    <div class="container hero__content">
+      <p class="pill"><span class="dot"></span><span>Version <span data-version>2.3.0</span> is live</span></p>
+      <h1 class="hero__title">Emnity<br><span class="accent">Client</span></h1>
+      <p class="hero__lede">The new Roblox alternative launcher. 21 built-in mods, from keystrokes and CPS to live FPS and ping graphs. One install, totally free.</p>
+      <div class="hero__ctas">
+        <a class="btn btn--primary btn--lg" href="#" data-download="auto">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Download for <strong data-os-label>Windows</strong></span>
+        </a>
+        <a class="btn btn--ghost btn--lg" href="#features">See features</a>
+      </div>
+      <p class="hero__meta">Free forever · Windows 10 and 11</p>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Highlights">
+    <div class="container stats__grid">
+      <div class="stat"><span class="stat__k">Single</span><span class="stat__v">Install</span></div>
+      <div class="stat"><span class="stat__k">21</span><span class="stat__v">Built-in mods</span></div>
+      <div class="stat"><span class="stat__k">Live</span><span class="stat__v">FPS, ping and system stats</span></div>
+      <div class="stat"><span class="stat__k">100%</span><span class="stat__v">Free</span></div>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="kicker">Why Emnity</p>
+        <h2>Built for players who <span class="accent">play to win.</span></h2>
+      </header>
+
+      <article class="feature reveal">
+        <div class="feature__media mock mock--stats" role="img" aria-label="Preview of Emnity's live stats overlay showing FPS, ping graph, CPU, RAM, GPU and network speed">
+          <div class="mock__bar"><span class="mock__dot"></span><span class="mock__dot"></span><span class="mock__dot"></span><span class="mock__title">Emnity · Live stats</span></div>
+          <div class="mock__grid">
+            <div class="tile tile--big"><span class="tile__k">FPS</span><span class="tile__v" data-live="fps">144</span></div>
+            <div class="tile tile--big"><span class="tile__k">Ping</span><span class="tile__v"><span data-live="ping">32</span><small>ms</small></span></div>
+            <div class="tile tile--graph"><span class="tile__k">Ping graph</span><svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><polyline data-live="graph" fill="none" stroke="currentColor" stroke-width="2" points=""/></svg></div>
+            <div class="tile"><span class="tile__k">CPU</span><span class="meter"><i data-live="cpu" style="width:38%"></i></span><span class="tile__s" data-live="cpu-t">38%</span></div>
+            <div class="tile"><span class="tile__k">RAM</span><span class="meter"><i data-live="ram" style="width:54%"></i></span><span class="tile__s" data-live="ram-t">54%</span></div>
+            <div class="tile"><span class="tile__k">GPU</span><span class="meter"><i data-live="gpu" style="width:61%"></i></span><span class="tile__s" data-live="gpu-t">61%</span></div>
+            <div class="tile"><span class="tile__k">Network</span><span class="tile__s">↓ <span data-live="down">48.2</span> Mb/s</span></div>
+          </div>
+        </div>
+        <div class="feature__copy">
+          <p class="kicker">Live stats</p>
+          <h3>Know exactly how you're running.</h3>
+          <p>See your FPS, ping, CPU, RAM and GPU right on screen while you play. Spot lag the moment it happens with a live ping graph and network speed readout.</p>
+          <ul class="checks">
+            <li>FPS, ping and ping graph</li>
+            <li>CPU/RAM, GPU and battery</li>
+            <li>Network speed and server info</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature feature--flip reveal">
+        <div class="feature__media mock mock--hud" role="img" aria-label="Preview of Emnity's HUD with keystrokes, CPS counter, custom crosshair and media player">
+          <div class="hud__cross" aria-hidden="true"></div>
+          <div class="hud__keys" aria-hidden="true">
+            <span class="key key--w" data-key="w">W</span>
+            <span class="key" data-key="a">A</span><span class="key" data-key="s">S</span><span class="key" data-key="d">D</span>
+            <span class="key key--wide" data-key="lmb">LMB</span><span class="key key--wide" data-key="rmb">RMB</span>
+            <span class="key key--space" data-key="space">SPACE</span>
+          </div>
+          <div class="hud__chips" aria-hidden="true">
+            <span class="hchip"><b data-live="cps">12</b> CPS</span>
+            <span class="hchip"><b data-live="apm">148</b> APM</span>
+            <span class="hchip" data-live="clock">11:42</span>
+          </div>
+          <div class="hud__media" aria-hidden="true">
+            <span class="hud__art"></span>
+            <span class="hud__track"><b>Now playing</b><span>Night Drive</span><span class="hud__prog"><i></i></span></span>
+            <span class="hud__ctrl">❚❚</span>
+          </div>
+        </div>
+        <div class="feature__copy">
+          <p class="kicker">Your HUD, your way</p>
+          <h3>Every overlay you need, built in.</h3>
+          <p>Show your keystrokes, track your CPS and APM, set a custom crosshair, and control your music without leaving the game. Turn each mod on or off whenever you want.</p>
+          <ul class="checks">
+            <li>Keystrokes, CPS, click stats and APM</li>
+            <li>Custom crosshair and custom text</li>
+            <li>Built-in media player and notes</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="mods" id="mods">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="kicker">Mods</p>
+        <h2>21 mods. <span class="accent">Zero setup.</span></h2>
+        <p class="section-sub">Turn anything on or off from the launcher. No file editing, no guesswork.</p>
+      </header>
+      <div class="mods__filters" role="tablist" aria-label="Filter mods">
+        <button class="chip is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="pvp">Input</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="hud">Info</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="perf">System</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="qol">Utility</button>
+      </div>
+      <ul class="mods__grid" id="mods-grid"></ul>
+    </div>
+  </section>
+
+  <div class="marquee-wrap"><div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Free forever</span><span>◆</span><span>Live FPS</span><span>◆</span><span>21 mods</span><span>◆</span><span>Keystrokes · CPS · Ping graph</span><span>◆</span><span>One install</span><span>◆</span>
+      <span>Free forever</span><span>◆</span><span>Live FPS</span><span>◆</span><span>21 mods</span><span>◆</span><span>Keystrokes · CPS · Ping graph</span><span>◆</span><span>One install</span><span>◆</span>
+    </div>
+  </div></div>
+
+  <section class="download" id="download">
+    <div class="container">
+      <header class="section-head section-head--center reveal">
+        <p class="kicker">Download</p>
+        <h2>Get <span class="accent">Emnity Client</span></h2>
+        <p class="section-sub">One installer. The launcher keeps itself up to date.</p>
+      </header>
+      <div class="platforms">
+        <article class="platform reveal" data-platform="windows">
+          <svg class="platform__icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.5 4.5v7H3zm0 13 7.5 1v-7H3zm8.5 1.1L21 21v-8.5h-9.5zm0-15.2V11.5H21V3z"/></svg>
+          <h3>Windows</h3>
+          <p>Windows 10 and 11 · 64-bit</p>
+          <a class="btn btn--primary" href="#" data-download="windows">Download .exe</a>
+        </article>
+        <article class="platform reveal" data-platform="mac">
+          <svg class="platform__icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>
+          <h3>macOS</h3>
+          <p>In the works</p>
+          <span class="btn btn--soon" aria-disabled="true">Coming soon</span>
+        </article>
+        <article class="platform reveal" data-platform="linux">
+          <svg class="platform__icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2c-2.2 0-3.6 1.9-3.6 4.5 0 1.4.4 2.4-.6 4-1.3 2-3.3 4.4-3.3 7 0 .7.2 1.3.6 1.8-.9.4-1.6 1-1.6 1.7 0 1 1.6 1 3.1 1 1.2 0 2.2-.4 3-.9.8.2 1.6.3 2.4.3s1.6-.1 2.4-.3c.8.5 1.8.9 3 .9 1.5 0 3.1 0 3.1-1 0-.7-.7-1.3-1.6-1.7.4-.5.6-1.1.6-1.8 0-2.6-2-5-3.3-7-1-1.6-.6-2.6-.6-4C15.6 3.9 14.2 2 12 2zm-1.5 4a.8 1 0 1 1 0 2 .8 1 0 0 1 0-2zm3 0a.8 1 0 1 1 0 2 .8 1 0 0 1 0-2zM12 8.7c.9 0 1.8.5 1.8.9s-.9 1-1.8 1-1.8-.6-1.8-1 .9-.9 1.8-.9z"/></svg>
+          <h3>Linux</h3>
+          <p>In the works</p>
+          <span class="btn btn--soon" aria-disabled="true">Coming soon</span>
+        </article>
+      </div>
+      <p class="download__note">Current version <strong data-version>2.3.0</strong> · Requires a Roblox account</p>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="container faq__inner">
+      <header class="section-head reveal">
+        <p class="kicker">FAQ</p>
+        <h2>Questions, <span class="accent">answered.</span></h2>
+      </header>
+      <div class="faq__list">
+        <details class="reveal"><summary>Is Emnity Client free?</summary><p>Yes. The client and every built-in mod are free. Optional cosmetics may be offered later, but nothing that affects gameplay is ever paywalled.</p></details>
+        <details class="reveal"><summary>Is it an exploit or cheat?</summary><p>No. Emnity's mods are on-screen overlays and tools, like keystrokes, FPS and a media player. It does not inject scripts or change how games play. As with any third-party launcher, use it at your own discretion.</p></details>
+        <details class="reveal"><summary>Does it work on Mac?</summary><p>Right now Emnity is Windows only (Windows 10 and 11). macOS and Linux versions are in the works.</p></details>
+        <details class="reveal"><summary>Is my Roblox account safe?</summary><p>You keep signing in through Roblox itself. Emnity never asks for or stores your password.</p></details>
+        <details class="reveal"><summary>How do I install it?</summary><p>Download the installer, run it, and launch any Roblox game like normal. Emnity opens automatically and handles its own updates.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="closer">
+    <div class="container closer__inner reveal">
+      <h2 class="closer__title">Ready to play<br><span class="accent">without limits?</span></h2>
+      <a class="btn btn--primary btn--lg" href="#" data-download="auto">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Download for <strong data-os-label>Windows</strong></span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div>
+      <a class="brand" href="#top" aria-label="Emnity Client home"><span class="brand__mark" aria-hidden="true">E</span><span class="brand__name">Emnity<span>Client</span></span></a>
+      <p class="footer__small">© <span id="year">2026</span> Emnity Client. Not affiliated with, endorsed by, or associated with Roblox Corporation.</p>
+    </div>
+    <nav class="footer__links" aria-label="Footer">
+      <a href="#download">Download</a>
+      <a href="#faq">FAQ</a>
+      <a href="#" data-link="discord">Discord</a>
+      <a href="#" data-link="twitter">X / Twitter</a>
+      <a href="#" data-link="youtube">YouTube</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
